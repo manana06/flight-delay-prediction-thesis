@@ -1,1 +1,6 @@
 # flight-delay-prediction-thesis
+Flight delays represent a critical challenge in the aviation industry, leading to significant economic losses and reduced passenger satisfaction. These delays are driven by complex, stochastic factors including adverse weather conditions, air traffic congestion, and operational bottlenecks. Current scheduling systems often lack the predictive capability to mitigate these disruptions effectively.
+
+This research aims to develop a robust machine learning framework to predict flight delays using historical operational and meteorological data. The project will implement and critically evaluate three distinct algorithms: Logistic Regression as a baseline statistical model, and two advanced ensemble methods, Gradient Boosting and CatBoost.
+
+Particular emphasis will be placed on CatBoost due to its superior ability to handle categorical variables (such as airline carriers and airport codes) without extensive preprocessing, which is a common hurdle in aviation datasets. The ultimate goal is to demonstrate how accurate predictions can enable airlines to transition from reactive to proactive management, optimizing resource allocation (e.g., ground crew and gate assignment) and improving schedule reliability.
